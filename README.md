@@ -170,3 +170,9 @@ Open `doc/index.html`. To fail the build on documentation warnings, use
 Mathematics uses ExDoc's documented KaTeX integration, with `$...$` for inline
 expressions and `$$...$$` for display expressions. Generated pages load pinned
 KaTeX assets from a CDN; no separate Mix or npm package is needed.
+
+## License
+
+Copyright 2027 University of Kitakyushu
+
+Licensed under the [Apache License, Version 2.0](LICENSE.md).

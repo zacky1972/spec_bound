@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2027 University of Kitakyushu
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule SpecBound.MixProject do
   use Mix.Project
 
@@ -10,6 +13,7 @@ defmodule SpecBound.MixProject do
       deps: deps(),
       name: "SpecBound",
       source_url: "https://github.com/zacky1972/spec_bound",
+      package: [licenses: ["Apache-2.0"]],
       docs: docs()
     ]
   end
@@ -32,7 +36,7 @@ defmodule SpecBound.MixProject do
       main: "readme",
       extras: documentation_extras(),
       groups_for_extras: [
-        Overview: ["README.md", "AGENTS.md"],
+        Overview: ["README.md", "AGENTS.md", "LICENSE.md"],
         "Design Decisions": ~r"^docs/decision/",
         Research: ~r"^docs/research/",
         Issues: ~r"^docs/issues/"
@@ -63,7 +67,7 @@ defmodule SpecBound.MixProject do
       |> Enum.filter(&File.regular?/1)
       |> Enum.uniq()
 
-    ["README.md", "AGENTS.md" | Enum.map(paths, &documentation_extra/1)]
+    ["README.md", "AGENTS.md", "LICENSE.md" | Enum.map(paths, &documentation_extra/1)]
   end
 
   defp documentation_extra(path) do

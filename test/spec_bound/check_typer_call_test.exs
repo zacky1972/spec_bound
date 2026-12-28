@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2027 University of Kitakyushu
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule SpecBound.CheckTypErCallTest do
   use ExUnit.Case, async: true
 

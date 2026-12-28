@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2027 University of Kitakyushu
+# SPDX-License-Identifier: Apache-2.0
+
 defmodule SpecBound do
   @moduledoc """
   A module intended to verify that Elixir clients uphold the specification that
