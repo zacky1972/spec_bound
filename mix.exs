@@ -47,7 +47,8 @@ defmodule SpecBound.MixProject do
     research_order = [
       "docs/research/project-background-and-scope.md",
       "docs/research/prior-work-and-research-position.md",
-      "docs/research/client-perspective-specification-proposal.md"
+      "docs/research/client-perspective-specification-proposal.md",
+      "docs/research/undefined-and-unspecified-behavior-in-api-contracts.md"
     ]
 
     paths =

@@ -150,6 +150,10 @@ uncertainty and make the justified scope explicit. Formalizing the documented
 contract, proving the client's obligations, and establishing the external
 implementation's conformance are separate claims.
 
+The [focused behavior-semantics review](undefined-and-unspecified-behavior-in-api-contracts.md)
+investigates these distinctions, candidate definitions, and their consequences
+for client verification.
+
 ## Consequences for the Initial Application
 
 Start the application assessment with MissingSig's selected TypEr entrypoint,

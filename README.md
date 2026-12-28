@@ -34,6 +34,7 @@ The notes are listed in the order carried into this project:
 1. [Project background and scope](docs/research/project-background-and-scope.md).
 2. [Prior work and research position](docs/research/prior-work-and-research-position.md).
 3. [Specification proposal from the client developer's perspective](docs/research/client-perspective-specification-proposal.md).
+4. [Undefined and unspecified behavior in API contracts](docs/research/undefined-and-unspecified-behavior-in-api-contracts.md).
 
 See [AGENTS.md](AGENTS.md) for the development process and evidence policy.
 
