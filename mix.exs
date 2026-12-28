@@ -48,7 +48,8 @@ defmodule SpecBound.MixProject do
       "docs/research/project-background-and-scope.md",
       "docs/research/prior-work-and-research-position.md",
       "docs/research/client-perspective-specification-proposal.md",
-      "docs/research/undefined-and-unspecified-behavior-in-api-contracts.md"
+      "docs/research/undefined-and-unspecified-behavior-in-api-contracts.md",
+      "docs/research/api-and-typer-input-output-cases.md"
     ]
 
     paths =
