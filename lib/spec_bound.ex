@@ -83,17 +83,4 @@ defmodule SpecBound do
          ]}
     end
   end
-
-  @doc """
-  Hello world.
-
-  ## Examples
-
-      iex> SpecBound.hello()
-      :world
-
-  """
-  def hello do
-    :world
-  end
 end
