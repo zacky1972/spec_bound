@@ -152,6 +152,7 @@ The notes are listed in the order carried into this project:
 3. [Specification proposal from the client developer's perspective](docs/research/client-perspective-specification-proposal.md).
 4. [Undefined and unspecified behavior in API contracts](docs/research/undefined-and-unspecified-behavior-in-api-contracts.md).
 5. [API proposal and TypEr input/output cases](docs/research/api-and-typer-input-output-cases.md).
+6. [RubyLemma techniques for contract validation and verification](docs/research/rubylemma-techniques-for-contract-validation.md).
 
 See [AGENTS.md](AGENTS.md) for the development process and evidence policy.
 
