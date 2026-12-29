@@ -54,7 +54,8 @@ defmodule SpecBound.MixProject do
       "docs/research/client-perspective-specification-proposal.md",
       "docs/research/undefined-and-unspecified-behavior-in-api-contracts.md",
       "docs/research/api-and-typer-input-output-cases.md",
-      "docs/research/rubylemma-techniques-for-contract-validation.md"
+      "docs/research/rubylemma-techniques-for-contract-validation.md",
+      "docs/research/jev-assisted-contract-judgments.md"
     ]
 
     paths =
